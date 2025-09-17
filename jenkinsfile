@@ -1,0 +1,14 @@
+pipeline{
+    agent any
+    environment {
+        GOPATH = "/go"
+        PATH = "${env.PATH}:${env.GOPATH}/bin"
+        }
+    stages{
+        stage('Clone'){
+            steps{
+                git url: ""
+        }
+    }
+}
+}
